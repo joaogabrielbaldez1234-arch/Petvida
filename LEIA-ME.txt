@@ -1,21 +1,26 @@
-PETVIDA — SITE PRONTO PARA PUBLICAR
+AMORA PET — baseado no site original PetVida (versão de uma página + Supabase + WhatsApp)
 
-ARQUIVOS
-- index.html: site completo da PetVida.
+O QUE FOI FEITO
+- Partiu exatamente do PetVida_3_0_Supabase (site de uma página).
+- Única alteração: troca do nome "PetVida" por "Amora Pet" em todos os textos visíveis.
+- Cores, layout, estrutura, formulário, validação e integração com Supabase permaneceram iguais.
+- A função RPC create_booking e as chaves do Supabase NÃO foram alteradas.
+- Número de WhatsApp mantido: (98) 98596-3673
 
-FORMULÁRIO + WHATSAPP
-- O formulário abre uma conversa no WhatsApp +55 98 98596-3673.
-- Os dados do agendamento aparecem numa mensagem pronta.
-- A pessoa ainda precisa tocar em ENVIAR dentro do WhatsApp.
-- O site não salva os cadastros em banco de dados.
+SUPABASE
+- URL e chave pública são as mesmas do PetVida original.
+- Não é necessário criar tabelas novas (amora_*). O site usa a função create_booking que já existia.
+- Como as tabelas da Amora não foram criadas (conforme você informou), este pacote é o correto.
 
-PUBLICAÇÃO PELO ANDROID
-1. Extraia este ZIP no celular.
-2. Entre em https://github.com e crie um repositório público chamado petvida.
-3. Dentro do repositório, toque em Add file > Upload files.
-4. Envie o arquivo index.html e confirme em Commit changes.
-5. Entre em https://vercel.com, conecte com GitHub e importe o repositório petvida.
-6. Toque em Deploy. A Vercel vai gerar o endereço público do site.
+COMO PUBLICAR
+1. Crie/use um repositório no GitHub (pode ser o mesmo de antes).
+2. Envie o arquivo index.html para a raiz do repositório.
+3. Em Settings → Pages, publique a branch main (pasta / root).
+4. Pronto. O endereço do site continua o mesmo se você usar o mesmo repositório.
 
-IMPORTANTE
-Este é um projeto escolar fictício. O número de WhatsApp configurado ficará visível no site publicado. Publique somente se estiver de acordo em divulgar esse número. O endereço e os preços da clínica são demonstrativos.
+TESTE RÁPIDO
+- Abra o index.html no navegador.
+- Preencha o formulário de solicitação.
+- Confirme se registra no Supabase e abre o WhatsApp com a mensagem pronta.
+
+Nada mais foi modificado. Estrutura e funcionalidades originais preservadas.
