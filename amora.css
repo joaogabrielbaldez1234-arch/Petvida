@@ -358,3 +358,12 @@ table.table{width:100%;border-collapse:collapse;font-size:.92rem}
   .section{padding:10px 0}
   .table-wrap{box-shadow:none}
 }
+
+
+/* Correção de robustez: o conteúdo nunca fica invisível se o JavaScript,
+   a CDN ou o IntersectionObserver falharem. As animações são apenas melhoria. */
+.js .reveal,
+.js .reveal.in {
+  opacity: 1 !important;
+  transform: none !important;
+}
