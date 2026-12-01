@@ -22,3 +22,11 @@ Settings → Pages → Branch `main` / pasta `/ (root)`. O endereço do site nã
 
 ## Segurança
 Somente a chave pública (publishable) está no front-end. A `service_role` nunca é usada. Todo acesso é protegido por RLS.
+
+
+## 4. Correção de robustez (pacote auditado)
+- O conteúdo com classe `reveal` permanece visível mesmo se JavaScript, CDN ou `IntersectionObserver` não carregar.
+- A estrutura original `assets/css`, `assets/js`, `assets/img` e `supabase` foi preservada; envie o conteúdo do ZIP para a raiz do repositório.
+- Imagens `hero.jpg` e `clinica.jpg` são opcionais; sem elas, a ilustração vetorial e os estilos continuam funcionando.
+- O pacote não inclui credenciais administrativas. A chave Supabase no `assets/js/config.js` é uma chave pública e as permissões reais dependem das políticas RLS no banco.
+- Antes de usar cadastro/agendamento em produção, execute a migração SQL e valide as políticas no Supabase. O pacote foi auditado estaticamente; não é possível confirmar o estado remoto do banco nem realizar login/agendamento sem acesso de teste autorizado.
